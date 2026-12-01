@@ -45,8 +45,8 @@ codegen-build-watch:
 codegen: codegen-clean codegen-build
 	go generate ./...
 
-.PHONY: test test-watch test-browser test-v8 test-sobek
-test: test-v8 test-sobek
+.PHONY: test test-watch test-browser test-sobek
+test: test-sobek
 	$(GO_TEST) -v -race -vet=all ./...
 
 test-wpt:
