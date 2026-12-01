@@ -1,6 +1,13 @@
 # Changelog - Gost-DOM
 
 
+## [0.13.2](https://github.com/gost-dom/browser/compare/v0.13.1...v0.13.2) (2026-12-01)
+
+
+### Features
+
+* Add Origin header on HTTP requests ([e950019](https://github.com/gost-dom/browser/commit/e95001922385b134050245d77e57933913b50251))
+
 ## [0.13.1](https://github.com/gost-dom/browser/compare/v0.13.0...v0.13.1) (2026-11-21)
 
 
