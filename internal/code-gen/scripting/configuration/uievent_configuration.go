@@ -22,8 +22,7 @@ func ConfigureEventSpecs(s *WebAPIConfig) {
 	mouseEvent.Method("relatedTarget").SetNotImplemented()
 
 	keyboardEvent := s.Type("KeyboardEvent")
-
-	keyboardEvent.Method("getModifierState").SetNotImplemented()
+	keyboardEvent.Method("getModifierState").SetCustomImplementation()
 }
 
 func ConfigurePointerEventSpecs(s *WebAPIConfig) {
