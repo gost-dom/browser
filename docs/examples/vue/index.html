@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gost-DOM Vue Example</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import { createApp, ref, h } from "https://esm.sh/vue@3/dist/vue.esm-browser.js";
+
+      createApp({
+        setup() {
+          const count = ref(0);
+          return () =>
+            h("main", [
+              h("h1", "Hello from Vue"),
+              h("button", { onClick: () => count.value++ }, `Count: ${count.value}`),
+            ]);
+        },
+      }).mount("#app");
+    </script>
+  </body>
+</html>
