@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gost-DOM Alpine.js Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3/dist/cdn.min.js"></script>
+  </head>
+  <body>
+    <main x-data="{ count: 0 }">
+      <h1>Hello from Alpine</h1>
+      <button @click="count++" x-text="'Count: ' + count"></button>
+    </main>
+  </body>
+</html>
