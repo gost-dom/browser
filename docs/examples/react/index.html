@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gost-DOM React Example</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import React from "https://esm.sh/react@18";
+      import { createRoot } from "https://esm.sh/react-dom@18/client";
+
+      function App() {
+        const [count, setCount] = React.useState(0);
+        return React.createElement(
+          "main",
+          null,
+          React.createElement("h1", null, "Hello from React"),
+          React.createElement(
+            "button",
+            { onClick: () => setCount((c) => c + 1) },
+            `Count: ${count}`
+          )
+        );
+      }
+
+      createRoot(document.getElementById("root")).render(React.createElement(App));
+    </script>
+  </body>
+</html>
